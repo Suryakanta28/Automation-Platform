@@ -98,7 +98,7 @@ git push -u origin main
 
 6. In **Advanced Settings**:
    - **Health Check Path**: `/api/health`
-   - **Auto-Deploy**: `Yes`
+   - **Auto-Deploy**: `Yes` / `On Commit` *(Automatically triggers a new deployment on every `git push`)*
 7. Click **Create Web Service**.
 8. Wait ~2-3 minutes for the build to finish. Once live, Render will give you a backend URL like:
    ```
@@ -112,7 +112,10 @@ Open `https://agentflow-backend-xxxx.onrender.com/api/health` in your browser. Y
   "ok": true,
   "name": "agentflow-ai",
   "status": "healthy",
-  "langGraph": "active (agentic-workflow-engine)"
+  "timestamp": "2026-08-25T15:33:09.123Z",
+  "langGraph": "not-installed",
+  "database": "mongodb",
+  "encryption": true
 }
 ```
 
