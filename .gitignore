@@ -1,0 +1,74 @@
+# ==========================================
+# Agentflow AI - Git Ignore
+# ==========================================
+
+# Dependencies
+node_modules/
+*/node_modules/
+.pnp
+.pnp.js
+
+# Production & Build outputs
+.next/
+*/.next/
+out/
+*/out/
+build/
+*/build/
+dist/
+*/dist/
+
+# Environment variables & secrets (CRITICAL - DO NOT COMMIT)
+.env
+.env*.local
+.env.development
+.env.test
+.env.production
+*.env
+server/.env
+client/.env
+client/.env.local
+client/.env.production
+client/.env.development
+
+# Preserved example env templates
+!.env.example
+!client/.env.example
+!server/.env.example
+
+# Logs & debugging
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS & Editor files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Testing & Coverage
+coverage/
+*/coverage/
+.nyc_output/
+
+# Temporary / Cache folders
+.cache/
+.turbo/
+.vercel/
+.temp/
+.tmp/
